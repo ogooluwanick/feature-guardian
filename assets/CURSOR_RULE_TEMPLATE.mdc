@@ -19,6 +19,10 @@ Full companion stack: `references/COMPANION_SKILLS.md` in the feature-guardian p
 
 Feature Guardian tracking is automatic unless the user has explicitly excluded the relevant feature (`Monitoring: EXCLUDED`).
 
+**Git push:** Never `git push` unless the user explicitly asked in this thread. You may ask if a push would help.
+
+**Scripts:** Run required scripts and CLIs yourself (`references/AGENT_EXECUTION.md`). Do not tell the user to run commands you could execute. Ask before sensitive or irreversible ops; on approval, you run them.
+
 Before declaring work done:
 
 1. Reconcile relevant `.feature-guardian/PRODUCT.md` and feature memory with actual evidence.

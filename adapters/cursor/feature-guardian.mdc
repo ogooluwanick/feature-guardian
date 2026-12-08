@@ -12,12 +12,17 @@ For any task that creates, modifies, debugs, tests, refactors, reviews, or compl
 3. Use **`unlazy`** for substantial work: write `GATES.md` from the skill's `assets/GATES_FEATURE_TEMPLATE.md` before implementation; do not claim done until gates pass.
 4. Use **`council`** when product direction is ambiguous or Feature Guardian reports alignment conflict before committing scope.
 5. Use **`impeccable`** + **`emil-design-eng`** for user-facing surfaces (web, mobile, email).
+6. **EdiblePots ecom + prod:** read **`.feature-guardian/COMPANION_SKILLS.md`** and load project skills (`product-capability`, `storefront-best-practices`, `ecommerce-checkout-optimization`, `building-storefronts`) per feature slug; use **click-path-audit** / **e2e-testing** before stable checkout; **deploy-to-vercel** + `docs/deploy-vercel.md` for ship work.
 
 Parity (forced, lean): read the feature parity **card index** at preflight (`references/PARITY.md`). On related work open listed provider/`check_here` paths only. Hash STALE/FAIL **blocks done** for touched contracts. Always report drifts to the user and ask when the fix is not obvious or needs a business decision. Run `check_parity.py --feature <slug> --check` before completion claims.
 
-Full companion stack: `references/COMPANION_SKILLS.md` in the feature-guardian package.
+Full companion stack: `.feature-guardian/COMPANION_SKILLS.md` (project) + `references/COMPANION_SKILLS.md` (FG package).
 
 Feature Guardian tracking is automatic unless the user excluded the feature (`Monitoring: EXCLUDED`).
+
+**Git push:** Never `git push` unless the user explicitly asked in this thread. You may ask if a push would help.
+
+**Scripts:** Run required scripts and CLIs yourself (`references/AGENT_EXECUTION.md`). Do not tell the user to run commands you could execute. Ask before sensitive or irreversible ops; on approval, you run them.
 
 Before declaring work done:
 

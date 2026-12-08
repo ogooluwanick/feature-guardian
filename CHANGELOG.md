@@ -2,6 +2,23 @@
 
 All notable changes to Feature Guardian are documented here.
 
+## [0.1.8] - 2026-12-08
+
+### Added
+
+- `references/AGENT_EXECUTION.md` — agents run required scripts; no end-of-task command handoff.
+- Non-negotiable rule **#15**; operating protocol and Cursor rules updated.
+
+### Changed
+
+- Sensitive scripts: ask to proceed, then agent executes (user does not copy-paste).
+
+## [0.1.7] - 2026-11-29
+
+### Changed
+
+- Non-negotiable rule **#14**: no unprompted `git push`; agents may ask for permission (`GIT_AND_MULTI_AGENT.md`, safety, Cursor rule).
+
 ## [0.1.6] - 2026-11-13
 
 ### Changed

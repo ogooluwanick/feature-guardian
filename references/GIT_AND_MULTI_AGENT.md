@@ -57,6 +57,8 @@ Different agents or sessions may update memory. Use:
 
 ## Commits and pushes
 
-Do not commit, push, force-push, or rewrite history unless the user asked.
+- **Push:** Never run `git push` without **explicit user permission** in the same conversation. Offering to push is allowed; pushing without a clear yes is not.
+- **Commit / stage / branch / PR draft:** Only when the user asked, or their project rules explicitly allow those steps for the task at hand.
+- **Never automatic:** force-push, history rewrite, remote branch delete, or push tags unless the user named that operation.
 
 Feature Guardian memory updates are part of the engineering task but follow the user's Git workflow preferences.

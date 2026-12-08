@@ -9,7 +9,7 @@ description: >-
   todos (FG-TODO), and cross-surface data, logic and prop parity across sessions.
 license: MIT
 metadata:
-  version: "0.1.6"
+  version: "0.1.8"
   schema-version: "0.1"
 ---
 
@@ -56,6 +56,10 @@ Preflight is mandatory when `.feature-guardian/` exists: [PREFLIGHT_PROTOCOL.md]
 12. **No feature is an island.** Use PRODUCT relationship map + **RELATED FEATURES** on primary and peers; preflight peer pass before shared or contract changes. See [FEATURE_PEER_AWARENESS.md](references/FEATURE_PEER_AWARENESS.md).
 
 13. **Connected contracts stay in parity.** Maintain a lean **parity card index** per feature; read it on related work; force investigation when STALE/FAIL or listed paths are touched. Follow [PARITY.md](references/PARITY.md). STALE/FAIL blocks done for touched contracts. Always report drifts to the user; ask when the fix is ambiguous or needs a business decision.
+
+14. **No unprompted git push.** Never `git push` (any remote, any branch) unless the user explicitly asked in that thread. Local commit, stage, branch, and PR prep are fine when the user asked for those. You may **ask** if a push would help; do not push after they stay silent or only asked for something else. See [GIT_AND_MULTI_AGENT.md](references/GIT_AND_MULTI_AGENT.md).
+
+15. **You run required scripts.** If the task needs a script or CLI step (indexes, migrations, FG tools, tests, codegen), **execute it in the session**. Never end with "run this command" when you could run it. For sensitive or irreversible ops, **ask first**, then **you run it** after approval, not the user. See [AGENT_EXECUTION.md](references/AGENT_EXECUTION.md).
 
 ## Parity is automatic (index first, force when needed)
 
@@ -160,6 +164,7 @@ Details: [SAFETY_AND_AUTONOMY.md](references/SAFETY_AND_AUTONOMY.md)
 | Peer awareness (not isolated) | [FEATURE_PEER_AWARENESS.md](references/FEATURE_PEER_AWARENESS.md) |
 | Feature boundaries, merge/split | [FEATURE_BOUNDARIES.md](references/FEATURE_BOUNDARIES.md) |
 | Git and multi-agent | [GIT_AND_MULTI_AGENT.md](references/GIT_AND_MULTI_AGENT.md) |
+| Run scripts (no handoff) | [AGENT_EXECUTION.md](references/AGENT_EXECUTION.md) |
 | Safety, opt-out, destructive ops | [SAFETY_AND_AUTONOMY.md](references/SAFETY_AND_AUTONOMY.md) |
 | Beginner experience | [BEGINNER_EXPERIENCE.md](references/BEGINNER_EXPERIENCE.md) |
 | Preflight and gates A–D | [PREFLIGHT_PROTOCOL.md](references/PREFLIGHT_PROTOCOL.md) |
@@ -200,4 +205,4 @@ Remaining: ... (explicit unknowns/limitations)
 
 ## Version
 
-Skill `0.1.6` · Schema `0.1`
+Skill `0.1.8` · Schema `0.1`

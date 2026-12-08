@@ -39,6 +39,8 @@ SELECT TEST DEPTH
       ↓
 IMPLEMENT
       ↓
+RUN REQUIRED SCRIPTS / CLI (agent executes; ask before sensitive ops)
+      ↓
 RUN DIRECT TESTS
       ↓
 RUN RELATED / DEPENDENCY TESTS

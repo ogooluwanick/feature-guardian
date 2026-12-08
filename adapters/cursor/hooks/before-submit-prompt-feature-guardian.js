@@ -47,6 +47,7 @@ const MANDATE = [
   'Full stack: `.cursor/skills/feature-guardian/references/COMPANION_SKILLS.md`',
   '',
   'End of work: reconcile memory, REVIEW_REQUIRED for affected completed features, validate_memory.py, pass gates.',
+  'Git: never push without explicit user ask. Scripts: run required CLIs yourself (AGENT_EXECUTION.md); ask before sensitive ops, then you execute.',
 ].join('\n');
 
 readStdin()

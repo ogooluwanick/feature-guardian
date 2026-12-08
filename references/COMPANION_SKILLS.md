@@ -24,7 +24,7 @@ TASTE (when user-facing) — impeccable + emil-design-eng
      ↓
 UNLAZY GATES — before substantial implementation
      ↓
-IMPLEMENT → VERIFY → FG MEMORY RECONCILIATION
+IMPLEMENT → RUN REQUIRED SCRIPTS (agent; see AGENT_EXECUTION.md) → VERIFY → FG MEMORY RECONCILIATION
      ↓
 UNLAZY GATE CHECK — before completion claim
 ```

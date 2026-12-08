@@ -30,7 +30,7 @@ Otherwise work autonomously.
 - drop tables/columns with data risk;
 - rewrite migration history;
 - delete feature memory (unless explicitly requested);
-- rotate credentials; force-push; delete branches;
+- rotate credentials; **git push to any remote** (unless the user explicitly asked); force-push; delete branches;
 - remove user data; irreversible infrastructure changes.
 
 If explicitly requested: explain consequences; preserve engineering history.

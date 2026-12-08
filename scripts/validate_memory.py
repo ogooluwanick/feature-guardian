@@ -22,7 +22,7 @@ from fg_memory_lib import parse_related_features  # noqa: E402
 from check_parity import inspect_feature  # noqa: E402
 
 FG_SCHEMA_VERSION = "0.1"
-SKILL_VERSION = "0.1.6"
+SKILL_VERSION = "0.1.8"
 
 VALID_FEATURE_STATUSES = {
     "DISCOVERED",
